@@ -87,7 +87,7 @@
 .footer-email-box {
   width: 453px;
   height: 80px;
-  margin-left: 80px;
+  margin-left: auto;
   display: flex;
   flex-direction: column;
 }
@@ -115,14 +115,16 @@
   background-color: transparent;
   padding-left: 16px;
   font-size: 12px;
-  line-height: 200%;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #ffffff;
+  transition: 250ms;
+  border-color: #31d0aa
 }
 
 .footer-email-input::placeholder {
   font-size: 12px;
-  line-height: 200%;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   color: #ffffff;
 }
@@ -140,6 +142,7 @@
   background: #4d5ae5;
   border: none;
   cursor: pointer;
+  transition: 250ms;
 }
 
 .footer-button-text {
