@@ -36,15 +36,16 @@
 }
 
 .header-menu-item {
+  padding: 24px 0;
 }
 
 .header-menu-link {
-   padding: 24px 0;
   font-weight: 500;
   font-size: 16px;
   line-height: 150%;
   letter-spacing: 0.02em;
   color: #2e2f42;
+  padding: 24px 0;
   transition-property: color;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -63,13 +64,14 @@
 .current::after {
   display: block;
   border-radius: 2px;
-  width: 100%;
+  width: 48px;
   height: 4px;
   background: #404bbf;
   content: "";
+  top: 66px;
   left: 0;
   position: absolute;
-  bottom: 0;
+  bottom: -1px;
 }
 
 .header-contact-info {
@@ -80,11 +82,10 @@
   display: flex;
   gap: 40px;
   align-items: center;
- 
 }
 
 .header-contact-info-item {
-  
+  padding: 24px 0;
 }
 
 .header-contact-info-link {

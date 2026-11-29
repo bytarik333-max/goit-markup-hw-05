@@ -3,6 +3,7 @@ body {
   color: #434455;
   background-color: #ffffff;
 }
+
 ul {
   list-style-type: none;
   margin: 0;
@@ -37,7 +38,7 @@ img {
   margin: 0 auto;
 }
 
-.sr-only {
+.visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
